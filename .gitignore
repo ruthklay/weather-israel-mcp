@@ -1,0 +1,5 @@
+.env
+# course repo copy (not part of this project)
+dovrot-ai-projects-master/
+.venv/
+__pycache__/
